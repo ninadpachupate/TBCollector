@@ -1,0 +1,18 @@
+  "thingsboard_host": "demo.thingsboard.io",
+  "thingsboard_port": 1883,
+  "use_tls": false,
+  "device_token": "YOUR_DEVICE_TOKEN",
+  "plc_ip": "PLC_IP_ADDRESS",
+  "plc_port": 502,
+  "poll_interval": 5,
+  "tags": [
+    {"name": "Voltage", "address": 321, "datatype": "float", "count": 2},
+    {"name": "Frequency", "address": 327, "datatype": "float", "count": 2},
+    {
+      "name": "ReactivePower",
+      "address": 313,
+      "datatype": "float",
+      "count": 2
+    }
+  ],
+  "buffer_file": "tb_buffer.json"
