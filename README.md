@@ -23,7 +23,7 @@ The collector is designed to be fault-tolerant, configurable, and suitable for c
 - ThingsBoard
 
 ## Architecture
-- PLC acts as data source
+- PLC acts as a data source
 - Python service polls configured registers
 - Telemetry is published using ThingsBoard MQTT API
 
@@ -37,7 +37,7 @@ All runtime configuration is managed through `config.json`:
 ## How to Run
 ### Prerequisites
 - Python 3.9 or higher
-- Access to a PLC supporting Modbus TCP
+- Access to a PLC supporting Modbus TCP (Ethernet cable is recommended)
 - A ThingsBoard instance and device access token
 
 ### Steps
@@ -58,4 +58,5 @@ cd TBCollector
 - TLS certificate-based MQTT
 - Dockerized deployment
 - Historian integration (Canary / OSI PI)
+
 
