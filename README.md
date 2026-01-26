@@ -35,9 +35,17 @@ All runtime configuration is managed through `config.json`:
 - Tag definitions
 
 ## How to Run
-1. Install Python 3.9+
-2. Install dependencies: paho-mqtt, pymodbus==2.5.3
+### Prerequisites
+- Python 3.9 or higher
+- Access to a PLC supporting Modbus TCP
+- A ThingsBoard instance and device access token
 
+### Steps
+
+1. Clone the repository
+```bash
+git clone https://github.com/<your-username>/TBCollector.git
+cd TBCollector
 
 ## Use Cases
 - Industrial IoT data collection
@@ -50,3 +58,4 @@ All runtime configuration is managed through `config.json`:
 - TLS certificate-based MQTT
 - Dockerized deployment
 - Historian integration (Canary / OSI PI)
+
